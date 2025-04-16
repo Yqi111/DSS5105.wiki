@@ -11,13 +11,11 @@
 
 # Page Flow
 
-The interface is structured into 4 main tabs:
+The interface is structured into a GPT assistant and 4 main tabs:
 
-```
-+----------------------------------------------------------------------------+
-| Car Performance | Sentiment Analysis | ESG Performance | Stock Performance |
-+----------------------------------------------------------------------------+
-```
+| Car Performance | Sentiment Analysis | ESG Performance | Stock Performance | 
+|----------------|--------------------|------------------|-------------------|
+
 
 Each tab displays a combination of raw metrics and visualizations.
 
@@ -25,54 +23,65 @@ Each tab displays a combination of raw metrics and visualizations.
 
 # Interaction Logic
 
-## 1. Brand & Model Selection
+## Brand & Model Selection
 
 - **Step 1**: User selects a car brand from dropdown (e.g., Tesla, BYD)
 - **Step 2**: Based on brand, model dropdown updates dynamically
 - **Step 3**: After selection, all tabs update with relevant data
 
+## Upload ESG Sentiment Report
+
+Users can upload a PDF-format ESG report directly through the interface. Once uploaded, the system automatically performs sentiment analysis using a fine-tuned DistilBERT model.
+
+The analysis extracts relevant content from the report, classifies it into Environmental, Social, and Governance categories, and calculates sentiment polarity scores for each. The final sentiment results are displayed under the **Sentiment Analysis** tab, where users can view:
+
+- Overall sentiment polarity (positive / neutral / negative)
+- Individual E/S/G sentiment scores
+- A summary bar showing sentiment distribution
+
+This allows users to assess a specific report’s sustainability tone at a glance.
+
+
 ---
 
 # Tab Details
 
-## Technical Tab
+## Car Performance Tab
 
-- **Vehicle Type**: Displays powertrain (electric/hybrid/fuel)
+- **Vehicle Type**: Displays powertrain (electricity/hybrid/gasoline)
 - **Specs Shown**:
   - Horsepower
   - 0–100 km/h acceleration
   - Energy consumption (kWh or L/100km)
 - **Scoring**:
+  - Overall car performance score
   - Performance score based on horsepower & acceleration
   - Emission score using GHG per 10k km
   - Price & energy cost score
-- **Display**: Score breakdown using numeric values and Plotly bar charts
 
 ---
 
-##  ESG Sentiment Tab
+##  Sentiment Analysis Tab
 
-- **ESG Reports**: Texts processed and classified (E/S/G)
+- **Scoring**:
+  - ESG Sentiment Polarity Scores
+  - ESG Sentiment Polarity Breakdown (E/S/G)
+  - ESG Sentiment Data Table
 - **Visualization**:
-  - Overall sentiment bar (green=positive, red=negative, gray=neutral)
-  - Individual E/S/G sentiment scores with color-coded blocks
-- **Source**: Analyzed from ESG reports using DistilBERT
+  - Sentiment Classification: A bar chart showing the distribution of positive, neutral, and negative statements within the ESG report.
+  - ESG Polarity Radar Analysis: A radar chart visualizing the sentiment scores across the Environmental, Social, and Governance dimensions.
 
 ---
 
-## ESG Score Tab
+## ESG Performance Tab
 
-- **Total ESG Score**: Displayed as a circle with percentage
-- **Subcomponents**:
-  - Water consumption per vehicle
-  - GHG emissions per vehicle
-  - Car production forecast
+- **Total ESG Score**: Displayed as a radar chart visualizing the scores across the Environmental, Social, and Governance dimensions.
 - **Charts**:
-  - Time series for each submetric (Plotly line graphs)
+  - Time series for number of cars produced
 
 ---
 
-## Stock Tab
+## Stock Performance Tab
 
 - **Data Source**: `yfinance` data fetched from backend
 - **Views**:
