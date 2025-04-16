@@ -46,7 +46,9 @@ In VS Code, open the `green-cars-esg` folder. Then:
 - Run:
 
 ```bash
-npm install
+brew install node
+pip install node
+pip install next
 npm run dev
 ```
 
