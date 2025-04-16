@@ -144,16 +144,12 @@ We connect to the Yahoo Finance API to automatically fetch real-time and histori
 - DeepSeek API
 
 **Process:** 
- 
 1. **Input Handling**  
    - Extracts the user’s question and current dashboard context (selected brand, stock info, performance metrics, sentiment data).
-
 2. **Validation**  
    - Filters out unrelated questions (non-automotive/ESG) using keyword relevance check.
-
 3. **System Prompt Construction**  
    - Builds a detailed prompt for DeepSeek with embedded brand data, stock prices, performance, and ESG metrics.
-
 4. **Response Generation**  
    - Sends the request to DeepSeek API with a tailored prompt.
    - Receives an answer containing:
@@ -162,6 +158,5 @@ We connect to the Yahoo Finance API to automatically fetch real-time and histori
      - Stock trends
      - Performance summary
      - Sentiment interpretation
-
 5. **Output Display**  
    - Returns and displays the response in the dashboard with GPT-style expert suggestions.
