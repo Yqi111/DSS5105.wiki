@@ -1,6 +1,6 @@
-## 1. Company ESG Scoring
+# 1. ESG Performance Scoring
 
-### Indicators and Scoring Rules
+## Indicators and Scoring Rules
 
 | Dimension         | Metric                           | Type      | Weight | Scoring Methodology                                                                 | Data Source                |
 |------------------|----------------------------------|-----------|--------|--------------------------------------------------------------------------------------|----------------------------|
@@ -11,7 +11,7 @@
 | Governance (25%) | Disclosure Transparency           | Binary     | 12.5%  | 1 (Full disclosure) = Full score; 0 = 0                                             | Audit Reports              |
 |                  | Leadership Gender Diversity       | Percentage | 12.5%  | Same as workforce diversity method                                                  | Board Diversity Reports    |
 
-### Key Parameters
+## Key Parameters
 
 - **Period:** 2019–2023  
 - **Sample:** 10 major automakers (Tesla, BYD, Toyota, etc.)  
@@ -20,7 +20,7 @@
   - Diversity: 60% of max (7.5/12.5)
 - **Normalization:** All environmental metrics divided by annual production volume
 
-### Calculation Example
+## Calculation Example
 
 **2022 Water Consumption (Median = 4,000m³/vehicle):**
 
@@ -28,20 +28,19 @@
 - Company B: 5,000 → 25 × (1 - (5000 - 4000)/4000) = 18.75  
 - Company C: 7,000 → 15 (minimum score)
 
----
 
-## 2. Car Technical Scoring
+# 2. Car Performance Scoring
 
 This framework evaluates vehicles using specifications from UltimateSpecs.
 
-### Input Data
+## Input Data
 
 - Horsepower  
 - Acceleration (0-100 km/h)  
 - Energy Consumption (kWh/100km or L/100km)  
 - Powertrain Type
 
-### Derived Metrics
+## Derived Metrics
 
 - **GHG Emissions (per 10,000 km):**
   - EV: 0.408 × Consumption × 100  
@@ -51,14 +50,14 @@ This framework evaluates vehicles using specifications from UltimateSpecs.
   - EV: 0.3 SGD/kWh  
   - Fuel: 2.6 SGD/L
 
-### Scoring Formula
+## Scoring Formula
 Score = (Horsepower / Acceleration)^β × (GHG_10k)^(-γ) × (Price)^(-σ)
 
 
 - β, γ, σ are user-defined weights  
 - (Horsepower / Acceleration) = Performance Factor  
 
-### Output
+## Output
 
 The final dataset includes:
 
@@ -67,11 +66,10 @@ The final dataset includes:
 - Four calculated scores based on consumer priorities  
 - Saved to `car_data_scored.csv`
 
----
 
-## 3. ESG Sentiment Analysis
+# 3. ESG Sentiment Analysis
 
-### Data Collection
+## Data Collection
 
 - **Period:** 2019–2023  
 - **Sources:** ESG reports from 10 automakers  
@@ -79,13 +77,13 @@ The final dataset includes:
   - Digital PDFs: `PyPDF2`  
   - Scanned PDFs: `PyMuPDF` + Tesseract (96.2% OCR accuracy)
 
-### Text Processing
+## Text Processing
 
 - Format normalization  
 - UTF-8 encoding  
 - Regex-based integrity checks
 
-### Classification
+## Classification
 
 Based on GRI Standards, includes:
 
@@ -93,7 +91,7 @@ Based on GRI Standards, includes:
 - Social (35 keywords)  
 - Governance (29 keywords)
 
-### Sentiment Model
+## Sentiment Model
 
 - **Model:** DistilBERT fine-tuned on FinBERT  
 - **F1-score:** 0.88  
@@ -102,7 +100,7 @@ Based on GRI Standards, includes:
   - Neutral: [-0.1, 0.1]  
   - Negative: < -0.1  
 
-### Aggregation
+## Aggregation
 
 Final Score = 0.4×E + 0.35×S + 0.25×G
 
@@ -110,63 +108,60 @@ Final Score = 0.4×E + 0.35×S + 0.25×G
 - Weights reflect ESG materiality  
 - Sentence-level mean scores
 
-### Validation
+## Validation
 
 - Manual checks (5%) → α = 0.81  
 - Sensitivity test (Δ < ±0.05)  
 - Cross-year consistency
 
----
 
 ## 4. Predictive Modelling
 
-Forecasts vehicle production volume based on past data.
+Forecasts future vehicle production volume based on historical trends.
 
-### Method
+- **Data Range**: 2019–2023 actual production volume  
+- **Model**: Linear Regression (best-fit line)  
+- **Forecast Horizon**: 2024–2029  
+- **Objective**: Support ESG trend analysis and assess projected industry growth
 
-- Data: 2019–2023 production volume  
-- Model: Linear Regression  
-- Forecast Horizon: 2024–2029  
-- Purpose: ESG trend projection + industry growth insight
+> While advanced models (e.g., Moving Average, Exponential Smoothing, Polynomial Regression, GRU) were explored, they suffered from overfitting due to the limited data points per brand. Linear regression was selected for its balance between interpretability and generalization.
 
----
 
-## 5. Stock Price Analysis
 
-Monitors EV-related stocks to support ESG-financial alignment.
+# 5. Stock Price Analysis
 
-### Tools
+We connect to the Yahoo Finance API to automatically fetch real-time and historical stock data based on selected companies.
 
-- `yfinance`  
-- Tesla, BYD, Toyota, NIO, etc.
+**Tools:**  
+`yahoo-finance2`, `fetch`, `Recharts`
 
-### Output
 
-- Daily, weekly, and monthly performance charts  
-- Time-series CSV logs  
-- Volatility insights
 
----
 
-## 6. Chat-GPT System
+# 6. Chat-GPT System
 
-### Role
+**Tools & API:**  
+- DeepSeek API
 
-Provides intelligent recommendations based on user ESG and performance preferences.
+**Process:** 
+ 
+1. **Input Handling**  
+   - Extracts the user’s question and current dashboard context (selected brand, stock info, performance metrics, sentiment data).
 
-### Process
+2. **Validation**  
+   - Filters out unrelated questions (non-automotive/ESG) using keyword relevance check.
 
-1. User inputs preference:  
-   - Performance-oriented  
-   - Sustainability-oriented  
-   - Balanced
+3. **System Prompt Construction**  
+   - Builds a detailed prompt for DeepSeek with embedded brand data, stock prices, performance, and ESG metrics.
 
-2. GPT integrates:  
-   - Technical score  
-   - ESG metric score  
-   - Sentiment score
+4. **Response Generation**  
+   - Sends the request to DeepSeek API with a tailored prompt.
+   - Receives an answer containing:
+     - Company-level recommendations
+     - ESG insights
+     - Stock trends
+     - Performance summary
+     - Sentiment interpretation
 
-3. Output:  
-   - Recommended EVs  
-   - Explanation and dashboard integration
-
+5. **Output Display**  
+   - Returns and displays the response in the dashboard with GPT-style expert suggestions.
