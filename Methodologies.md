@@ -118,7 +118,7 @@ Final Score = 0.4×E + 0.35×S + 0.25×G
 
 
 
-# 4. Predictive Modelling
+## 3.4 Predictive Modelling
 
 Forecasts future vehicle production volume based on historical trends.
 
@@ -131,7 +131,7 @@ Forecasts future vehicle production volume based on historical trends.
 
 
 
-# 5. Stock Price Analysis
+# 4. Stock Price Analysis
 
 We connect to the Yahoo Finance API to automatically fetch real-time and historical stock data based on selected companies.
 
@@ -141,7 +141,7 @@ We connect to the Yahoo Finance API to automatically fetch real-time and histori
 
 
 
-# 6. Chat-GPT System
+# 5. Chat-GPT System
 
 **Tools & API:**  
 - DeepSeek API
