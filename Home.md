@@ -10,5 +10,6 @@ The automotive sector's evolution demands tools evaluating both vehicle performa
 
 ### Contents
 
-- [Methodologies](Methodologies)
 
+- [Methodologies](Methodologies)
+- [Getting-Started](Getting-Started)
