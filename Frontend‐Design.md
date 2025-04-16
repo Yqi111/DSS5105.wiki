@@ -93,29 +93,29 @@ The analysis extracts relevant content from the report, classifies it into Envir
 
 The chatbox enables real-time interaction with the system. It allows users to ask questions, request insights, and receive instant responses based on the data.
 
-## Key Features:
-- **Real-time Interaction**: Instant responses from the system.
-- **User Input**: Simple text input for user queries.
-- **AI Integration**: Responds with ESG analysis, sentiment insights, etc.
-- **Minimalist UI**: Non-intrusive design that integrates smoothly with the dashboard.
-- **Error Handling**: Displays clear error messages if issues arise.
+- **Key Features**:
+  - Real-time Interaction: Instant responses from the system.
+  - User Input: Simple text input for user queries.
+  - AI Integration: Responds with ESG analysis, sentiment insights, etc.
+  - Minimalist UI: Non-intrusive design that integrates smoothly with the dashboard.
+  - Error Handling: Displays clear error messages if issues arise.
 
 
 # 6. Routing & State Management
 
 The application is structured around a modular and responsive routing and state management system. Each tab dynamically fetches and renders its data as needed.
 
-## Key Logic
+- **Key Logic**:
 
-- **Dynamic Data Fetching**: Each tab (e.g., Car Performance) uses `useEffect` to fetch relevant data from the backend asynchronously via endpoints like `/api/performance`.
-- **Loading State**: While data is being fetched, a loading spinner is shown to enhance user experience.
-- **Conditional Rendering**: Once data is loaded, it is filtered based on the user's brand and model selections before being rendered into grids or visualizations.
-- **Tab Management**: Tabs are rendered using `<TabsContent value="...">` components from `shadcn/ui`, each containing its own logic and layout.
-- **State-Driven Selections**:
-  - Brand and model selections are tracked using React state.
-  - Filtering logic ensures only relevant data is displayed based on current selections.
-- **No Full Routing**: The entire interface lives inside `page.tsx`. There is no full-page routing; all transitions happen within tabs and controlled components.
-- **API Optimization**: Cached state prevents redundant fetching when switching tabs unless forced.
+  - Dynamic Data Fetching: Each tab (e.g., Car Performance) uses `useEffect` to fetch relevant data from the backend asynchronously via endpoints like `/api/performance`.
+  - Loading State: While data is being fetched, a loading spinner is shown to enhance user experience.
+  - Conditional Rendering: Once data is loaded, it is filtered based on the user's brand and model selections before being rendered into grids or visualizations.
+  - Tab Management: Tabs are rendered using `<TabsContent value="...">` components from `shadcn/ui`, each containing its own logic and layout.
+  - State-Driven Selections:
+    - Brand and model selections are tracked using React state.
+    - Filtering logic ensures only relevant data is displayed based on current selections.
+  - No Full Routing: The entire interface lives inside `page.tsx`. There is no full-page routing; all transitions happen within tabs and controlled components.
+  - API Optimization: Cached state prevents redundant fetching when switching tabs unless forced.
 
 
 
