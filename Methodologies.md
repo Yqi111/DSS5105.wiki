@@ -1,9 +1,3 @@
-# Methodologies
-
-This section outlines the core methodologies adopted in the Green Cars ESG system, which integrates technical performance and ESG intelligence.
-
----
-
 ## 1. Company ESG Scoring
 
 ### Indicators and Scoring Rules
