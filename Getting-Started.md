@@ -1,9 +1,3 @@
-# Getting Started
-
-This guide walks you through setting up and running the **Green Cars ESG System** locally.
-
----
-
 ## Prerequisites
 
 Before you begin, make sure you have the following installed:
