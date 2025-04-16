@@ -9,7 +9,7 @@ This project integrates vehicle performance evaluation with ESG (Environmental, 
 The automotive sector's evolution demands tools evaluating both vehicle performance and manufacturer sustainability. Our integrated system combines technical specifications (safety, efficiency, emissions) with ESG metrics (carbon disclosure, labor practices, governance), enabling balanced assessments that align consumer preferences with sustainability values through standardized vehicle evaluations.
 
 ## Contents
-1. [Methodologies](1.Methodologies)
+1. [Methodologies](1. Methodologies)
 2. [Frontend Design](2.Frontend-Design)
 3. [Getting Started](3.Getting-Started)
 
