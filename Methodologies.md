@@ -3,14 +3,14 @@
 
 This framework evaluates vehicles using specifications from UltimateSpecs.
 
-## Input Data
+## 1.1 Input Data
 
 - Horsepower  
 - Acceleration (0-100 km/h)  
 - Energy Consumption (kWh/100km or L/100km)  
 - Powertrain Type
 
-## Derived Metrics
+## 1.2 Derived Metrics
 
 - **GHG Emissions (per 10,000 km):**
   - EV: 0.408 × Consumption × 100  
@@ -20,14 +20,14 @@ This framework evaluates vehicles using specifications from UltimateSpecs.
   - EV: 0.3 SGD/kWh  
   - Fuel: 2.6 SGD/L
 
-## Scoring Formula
+## 1.3 Scoring Formula
 Score = (Horsepower / Acceleration)^β × (GHG_10k)^(-γ) × (Price)^(-σ)
 
 
 - β, γ, σ are user-defined weights  
 - (Horsepower / Acceleration) = Performance Factor  
 
-## Output
+## 1.4 Output
 
 The final dataset includes:
 
@@ -39,7 +39,7 @@ The final dataset includes:
 
 # 2. ESG Sentiment Analysis
 
-## Data Collection
+## 2.1 Data Collection
 
 - **Period:** 2019–2023  
 - **Sources:** ESG reports from 10 automakers  
@@ -47,13 +47,13 @@ The final dataset includes:
   - Digital PDFs: `PyPDF2`  
   - Scanned PDFs: `PyMuPDF` + Tesseract (96.2% OCR accuracy)
 
-## Text Processing
+## 2.2 Text Processing
 
 - Format normalization  
 - UTF-8 encoding  
 - Regex-based integrity checks
 
-## Classification
+## 2.3 Classification
 
 Based on GRI Standards, includes:
 
@@ -61,7 +61,7 @@ Based on GRI Standards, includes:
 - Social (35 keywords)  
 - Governance (29 keywords)
 
-## Sentiment Model
+## 2.4 Sentiment Model
 
 - **Model:** DistilBERT fine-tuned on FinBERT  
 - **F1-score:** 0.88  
@@ -70,7 +70,7 @@ Based on GRI Standards, includes:
   - Neutral: [-0.1, 0.1]  
   - Negative: < -0.1  
 
-## Aggregation
+## 2.5 Aggregation
 
 Final Score = 0.4×E + 0.35×S + 0.25×G
 
@@ -78,7 +78,7 @@ Final Score = 0.4×E + 0.35×S + 0.25×G
 - Weights reflect ESG materiality  
 - Sentence-level mean scores
 
-## Validation
+## 2.6 Validation
 
 - Manual checks (5%) → α = 0.81  
 - Sensitivity test (Δ < ±0.05)  
@@ -86,7 +86,7 @@ Final Score = 0.4×E + 0.35×S + 0.25×G
 
 # 3. ESG Performance Scoring
 
-## Indicators and Scoring Rules
+## 3.1 Indicators and Scoring Rules
 
 | Dimension         | Metric                           | Type      | Weight | Scoring Methodology                                                                 | Data Source                |
 |------------------|----------------------------------|-----------|--------|--------------------------------------------------------------------------------------|----------------------------|
@@ -97,7 +97,7 @@ Final Score = 0.4×E + 0.35×S + 0.25×G
 | Governance (25%) | Disclosure Transparency           | Binary     | 12.5%  | 1 (Full disclosure) = Full score; 0 = 0                                             | Audit Reports              |
 |                  | Leadership Gender Diversity       | Percentage | 12.5%  | Same as workforce diversity method                                                  | Board Diversity Reports    |
 
-## Key Parameters
+## 3.2 Key Parameters
 
 - **Period:** 2019–2023  
 - **Sample:** 10 major automakers (Tesla, BYD, Toyota, etc.)  
@@ -106,7 +106,7 @@ Final Score = 0.4×E + 0.35×S + 0.25×G
   - Diversity: 60% of max (7.5/12.5)
 - **Normalization:** All environmental metrics divided by annual production volume
 
-## Calculation Example
+## 3.3 Calculation Example
 
 **2022 Water Consumption (Median = 4,000m³/vehicle):**
 
