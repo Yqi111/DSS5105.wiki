@@ -1,4 +1,5 @@
-# 1. Framework & Tech Stack
+# 2. Frontend Design
+## 2.1 Framework & Tech Stack
 
 - **Framework**: [Next.js](https://nextjs.org/) with Node.js 
 - **Styling**: Tailwind CSS  
@@ -10,7 +11,7 @@
   - **Next.js API Routes**: server-side fetch via Next.js API routes
 
 
-# 2. Page Flow
+## 2.2 Page Flow
 
 The interface is structured into a GPT assistant and 4 main tabs:
 
@@ -21,15 +22,15 @@ The interface is structured into a GPT assistant and 4 main tabs:
 Each tab displays a combination of raw metrics and visualizations.
 
 
-# 3. Interaction Logic
+## 2.3 Interaction Logic
 
-## 3.1 Brand & Model Selection
+### 2.3.1 Brand & Model Selection
 
 - **Step 1**: User selects a car brand from dropdown (e.g., Tesla, BYD)
 - **Step 2**: Based on brand, model dropdown updates dynamically
 - **Step 3**: After selection, all tabs update with relevant data
 
-## 3.2 Upload ESG Sentiment Report
+### 2.3.2 Upload ESG Sentiment Report
 
 Users can upload a PDF-format ESG report directly through the interface. Once uploaded, the system automatically performs sentiment analysis using a fine-tuned DistilBERT model.
 
@@ -41,9 +42,9 @@ The analysis extracts relevant content from the report, classifies it into Envir
 
 
 
-# 4. Tab Details
+## 2.4 Tab Details
 
-## 4.1 Car Performance Tab
+### 2.4.1 Car Performance Tab
 
 - **Vehicle Type**: Displays powertrain (electricity/hybrid/gasoline)
 - **Specs Shown**:
@@ -58,7 +59,7 @@ The analysis extracts relevant content from the report, classifies it into Envir
 
 
 
-##  4.2 Sentiment Analysis Tab
+###  2.4.2 Sentiment Analysis Tab
 
 - **Scoring**:
   - ESG sentiment polarity scores
@@ -70,7 +71,7 @@ The analysis extracts relevant content from the report, classifies it into Envir
 
 
 
-## 4.3 ESG Performance Tab
+### 2.4.3 ESG Performance Tab
 
 - **Total ESG Score**: 
   - Displayed as a radar chart visualizing the scores across the Environmental, Social, and Governance dimensions.
@@ -79,7 +80,7 @@ The analysis extracts relevant content from the report, classifies it into Envir
 
 
 
-## 4.4 Stock Performance Tab
+### 2.4.4 Stock Performance Tab
 
 - **Data Source**: `yfinance` data fetched from backend
 - **Views**:
@@ -89,7 +90,7 @@ The analysis extracts relevant content from the report, classifies it into Envir
   - Market capitalization
 - **Charts**: Line chart showing real-time trends for selected automaker
 
-# 5. Chatbox Design
+## 2.5 Chatbox Design
 
 The chatbox enables real-time interaction with the system. It allows users to ask questions, request insights, and receive instant responses based on the data.
 
@@ -101,7 +102,7 @@ The chatbox enables real-time interaction with the system. It allows users to as
   - Error Handling: Displays clear error messages if issues arise.
 
 
-# 6. Routing & State Management
+## 2.6 Routing & State Management
 
 The application is structured around a modular and responsive routing and state management system. Each tab dynamically fetches and renders its data as needed.
 
@@ -119,14 +120,14 @@ The application is structured around a modular and responsive routing and state 
 
 
 
-# 7. Testing & Responsiveness
+## 2.7 Testing & Responsiveness
 
 - **Responsive Layout**: Grid-based with Tailwind breakpoints
 - **Tested Browsers**: Chrome, Safari, Edge
 - **Mobile Support**: UI adapts to screen size, tabs become stackable
 
 
-# 8. Future Improvements
+## 2.8 Future Improvements
 
 - Add loading spinners during data fetch
 - Allow user-defined weights for technical scoring
