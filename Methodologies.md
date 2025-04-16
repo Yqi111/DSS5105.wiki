@@ -1,35 +1,5 @@
-# 1. ESG Performance Scoring
 
-## Indicators and Scoring Rules
-
-| Dimension         | Metric                           | Type      | Weight | Scoring Methodology                                                                 | Data Source                |
-|------------------|----------------------------------|-----------|--------|--------------------------------------------------------------------------------------|----------------------------|
-| Environmental (50%) | Water Consumption/Vehicle        | Continuous | 25%    | Score = 25 × (1 - (actual - median)/median) if > median; Full score if ≤ median (Min: 15) | ESG Reports + Production Data |
-|                  | GHG Emissions/Vehicle (Scope 1&2) | Continuous | 25%    | Same as water consumption method                                                    | CDP Reports                |
-| Social (25%)     | Labor Practices Compliance        | Binary     | 12.5%  | 1 (Compliant) = Full score; 0 = 0                                                   | SA8000 Certification       |
-|                  | Workforce Gender Diversity        | Percentage | 12.5%  | Score = 12.5 × (actual / max_industry)                                              | CSR Reports                |
-| Governance (25%) | Disclosure Transparency           | Binary     | 12.5%  | 1 (Full disclosure) = Full score; 0 = 0                                             | Audit Reports              |
-|                  | Leadership Gender Diversity       | Percentage | 12.5%  | Same as workforce diversity method                                                  | Board Diversity Reports    |
-
-## Key Parameters
-
-- **Period:** 2019–2023  
-- **Sample:** 10 major automakers (Tesla, BYD, Toyota, etc.)  
-- **Minimum Scores:**
-  - Environmental: 60% of max (15/25)
-  - Diversity: 60% of max (7.5/12.5)
-- **Normalization:** All environmental metrics divided by annual production volume
-
-## Calculation Example
-
-**2022 Water Consumption (Median = 4,000m³/vehicle):**
-
-- Company A: 3,500 → 25 (≤ median)  
-- Company B: 5,000 → 25 × (1 - (5000 - 4000)/4000) = 18.75  
-- Company C: 7,000 → 15 (minimum score)
-
-
-# 2. Car Performance Scoring
+# 1. Car Performance Scoring
 
 This framework evaluates vehicles using specifications from UltimateSpecs.
 
@@ -67,7 +37,7 @@ The final dataset includes:
 - Saved to `car_data_scored.csv`
 
 
-# 3. ESG Sentiment Analysis
+# 2. ESG Sentiment Analysis
 
 ## Data Collection
 
@@ -113,6 +83,37 @@ Final Score = 0.4×E + 0.35×S + 0.25×G
 - Manual checks (5%) → α = 0.81  
 - Sensitivity test (Δ < ±0.05)  
 - Cross-year consistency
+
+# 3. ESG Performance Scoring
+
+## Indicators and Scoring Rules
+
+| Dimension         | Metric                           | Type      | Weight | Scoring Methodology                                                                 | Data Source                |
+|------------------|----------------------------------|-----------|--------|--------------------------------------------------------------------------------------|----------------------------|
+| Environmental (50%) | Water Consumption/Vehicle        | Continuous | 25%    | Score = 25 × (1 - (actual - median)/median) if > median; Full score if ≤ median (Min: 15) | ESG Reports + Production Data |
+|                  | GHG Emissions/Vehicle (Scope 1&2) | Continuous | 25%    | Same as water consumption method                                                    | CDP Reports                |
+| Social (25%)     | Labor Practices Compliance        | Binary     | 12.5%  | 1 (Compliant) = Full score; 0 = 0                                                   | SA8000 Certification       |
+|                  | Workforce Gender Diversity        | Percentage | 12.5%  | Score = 12.5 × (actual / max_industry)                                              | CSR Reports                |
+| Governance (25%) | Disclosure Transparency           | Binary     | 12.5%  | 1 (Full disclosure) = Full score; 0 = 0                                             | Audit Reports              |
+|                  | Leadership Gender Diversity       | Percentage | 12.5%  | Same as workforce diversity method                                                  | Board Diversity Reports    |
+
+## Key Parameters
+
+- **Period:** 2019–2023  
+- **Sample:** 10 major automakers (Tesla, BYD, Toyota, etc.)  
+- **Minimum Scores:**
+  - Environmental: 60% of max (15/25)
+  - Diversity: 60% of max (7.5/12.5)
+- **Normalization:** All environmental metrics divided by annual production volume
+
+## Calculation Example
+
+**2022 Water Consumption (Median = 4,000m³/vehicle):**
+
+- Company A: 3,500 → 25 (≤ median)  
+- Company B: 5,000 → 25 × (1 - (5000 - 4000)/4000) = 18.75  
+- Company C: 7,000 → 15 (minimum score)
+
 
 
 ## 4. Predictive Modelling
