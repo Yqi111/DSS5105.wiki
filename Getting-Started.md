@@ -34,7 +34,7 @@ green-cars-esg/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/green-cars-esg.git
+git clone https://github.com/Yqi111/DSS5105.git
 cd green-cars-esg
 ```
 
