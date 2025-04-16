@@ -1,4 +1,4 @@
-## Prerequisites
+# 1. Prerequisites
 
 Before you begin, make sure you have the following installed:
 
@@ -13,9 +13,8 @@ Before you begin, make sure you have the following installed:
   pip install uvicorn
   ```
 
----
 
-## Project Structure
+# 2. Project Structure
 
 ```
 green-cars-esg/
@@ -30,29 +29,28 @@ green-cars-esg/
 ├── ...
 ```
 
----
 
-## Run the Project Locally
+# 3. Run the Project Locally
 
-### 1. Clone the Repository
+## 1. Clone the Repository
 
 ```bash
 git clone https://github.com/Yqi111/DSS5105.git
 cd green-cars-esg
 ```
 
-### 2. Create Python Virtual Environment
+## 2. Create Python Virtual Environment
 ```bash
 python -m venv venv
 source venv/bin/activate
 ```
 
-### 3. Install Python Dependencies
+## 3. Install Python Dependencies
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Start the Frontend (Next.js + Tailwind)
+## 4. Start the Frontend (Next.js + Tailwind)
 
 In VS Code, open the `green-cars-esg` folder. Then:
 
@@ -69,7 +67,7 @@ npm run dev
 The frontend will run at:  
 👉 http://localhost:3000
 
-### 5. Start the Backend (FastAPI)
+## 5. Start the Backend (FastAPI)
 
 - Open **Terminal B** in the same folder
 - Run:
@@ -81,16 +79,14 @@ uvicorn main:app --reload
 The backend API will run at:  
 👉 http://127.0.0.1:8000
 
----
 
-## All Set!
+# 4. All Set!
 
 You can now access the full system at [http://localhost:3000](http://localhost:3000).  
 The frontend will connect automatically to the FastAPI backend running on port 8000.
 
----
 
-## Quick Test
+# 5. Quick Test
 
 Try the following steps:
 
@@ -99,9 +95,8 @@ Try the following steps:
 - Explore sentiment analysis
 - Try Chat-GPT investment recommendation
 
----
 
-## Troubleshooting
+# 6. Troubleshooting
 
 - **Port already in use**  
   Kill the existing process or change the port in config
@@ -109,8 +104,4 @@ Try the following steps:
 - **Backend not responding**  
   Make sure FastAPI is running at `http://127.0.0.1:8000`
 
----
 
-## Contact
-
-For setup issues or feedback, feel free to raise an issue or reach out to the maintainer.
