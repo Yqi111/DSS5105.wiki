@@ -1,12 +1,11 @@
 # Framework & Tech Stack
 
-- **Framework**: [Next.js](https://nextjs.org/)  
+- **Framework**: [Next.js](https://nextjs.org/) with Node.js 
 - **Styling**: Tailwind CSS  
 - **Charting**: Plotly.js & React-Plotly  
 - **UI Library**: shadcn/ui  
 - **State Management**: useState, useEffect (React Hooks)  
-- **Data Fetching**: `fetch()` calls to FastAPI backend (`http://127.0.0.1:8000`)
-
+- **Data Fetching**: `fetch()` calls to FastAPI backend
 ---
 
 # Page Flow
