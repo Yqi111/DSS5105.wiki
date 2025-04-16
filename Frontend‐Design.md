@@ -14,9 +14,9 @@
 The interface is structured into 4 main tabs:
 
 ```
-+---------------------------------------------+
-| 🚘 Technical | 📈 ESG Sentiment | 📊 ESG Score | 📉 Stock |
-+---------------------------------------------+
++----------------------------------------------------------------------------+
+| Car Performance | Sentiment Analysis | ESG Performance | Stock Performance |
++----------------------------------------------------------------------------+
 ```
 
 Each tab displays a combination of raw metrics and visualizations.
