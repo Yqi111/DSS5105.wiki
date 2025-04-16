@@ -1,4 +1,5 @@
-# 1. Prerequisites
+# 3. Getting Started
+## 3.1 Prerequisites
 
 Before you begin, make sure you have the following installed:
 
@@ -14,7 +15,7 @@ Before you begin, make sure you have the following installed:
   ```
 
 
-# 2. Project Structure
+## 3.2 Project Structure
 
 ```
 green-cars-esg/
@@ -30,27 +31,27 @@ green-cars-esg/
 ```
 
 
-# 3. Run the Project Locally
+## 3.3 Run the Project Locally
 
-## 3.1 Clone the Repository
+### 3.3.1 Clone the Repository
 
 ```bash
 git clone https://github.com/Yqi111/DSS5105.git
 cd green-cars-esg
 ```
 
-## 3.2 Create Python Virtual Environment
+### 3.3.2 Create Python Virtual Environment
 ```bash
 python -m venv venv
 source venv/bin/activate
 ```
 
-## 3.3 Install Python Dependencies
+### 3.3.3 Install Python Dependencies
 ```bash
 pip install -r requirements.txt
 ```
 
-## 3.4 Start the Frontend (Next.js + Tailwind)
+### 3.3.4 Start the Frontend (Next.js + Tailwind)
 
 Open the `green-cars-esg` folder in your preferred code editor or terminal. Then:
 
@@ -68,7 +69,7 @@ npm run dev
 The frontend will run at:  
 http://localhost:3000
 
-## 3.5 Start the Backend (FastAPI)
+### 3.3.5 Start the Backend (FastAPI)
 
 - Open **Terminal B** in the same folder
 - Run:
@@ -81,13 +82,13 @@ The backend API will run at:
 http://127.0.0.1:8000
 
 
-# 4. All Set!
+## 3.4 All Set!
 
 You can now access the full system at [http://localhost:3000](http://localhost:3000).  
 The frontend will connect automatically to the FastAPI backend running on port 8000.
 
 
-# 5. Quick Test
+## 3.5 Quick Test
 
 Try the following steps:
 
@@ -97,7 +98,7 @@ Try the following steps:
 - Try Chat-GPT investment recommendation
 
 
-# 6. Troubleshooting
+## 3.6 Troubleshooting
 
 - **Port already in use**  
   Kill the existing process or change the port in config
