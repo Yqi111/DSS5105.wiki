@@ -52,7 +52,8 @@ pip install -r requirements.txt
 
 ## 3.4 Start the Frontend (Next.js + Tailwind)
 
-In VS Code, open the `green-cars-esg` folder. Then:
+Open the `green-cars-esg` folder in your preferred code editor or terminal. Then:
+
 
 - Open **Terminal A**
 - Run:
@@ -65,7 +66,7 @@ npm run dev
 ```
 
 The frontend will run at:  
-👉 http://localhost:3000
+http://localhost:3000
 
 ## 3.5 Start the Backend (FastAPI)
 
@@ -77,7 +78,7 @@ uvicorn main:app --reload
 ```
 
 The backend API will run at:  
-👉 http://127.0.0.1:8000
+http://127.0.0.1:8000
 
 
 # 4. All Set!
