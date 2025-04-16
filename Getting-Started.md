@@ -5,8 +5,8 @@ Before you begin, make sure you have the following installed:
 
 - [Node.js (LTS version)](https://nodejs.org/)
 - [Python 3.8+](https://www.python.org/)
-- [VS Code](https://code.visualstudio.com/)
 - [npm](https://www.npmjs.com/)
+- A code editor of your choice (e.g., [VS Code](https://code.visualstudio.com/))
 - [uvicorn](https://www.uvicorn.org/)  
   Install with:  
   ```bash
