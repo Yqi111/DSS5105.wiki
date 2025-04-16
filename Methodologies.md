@@ -48,7 +48,7 @@ The final dataset includes:
 - **Sources:** ESG reports from 10 automakers  
 - **Text Extraction:**
   - Digital PDFs: `PyPDF2`  
-  - Scanned PDFs: `PyMuPDF` + Tesseract (96.2% OCR accuracy)
+  - Scanned PDFs: `PyMuPDF` + Tesseract 
 
 ## 2.2 Text Processing
 
