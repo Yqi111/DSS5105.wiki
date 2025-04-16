@@ -1,4 +1,4 @@
-# Framework & Tech Stack
+# 1. Framework & Tech Stack
 
 - **Framework**: [Next.js](https://nextjs.org/) with Node.js 
 - **Styling**: Tailwind CSS  
@@ -9,9 +9,8 @@
   - **FastAPI Backend**: fetch() calls to FastAPI backend
   - **Next.js API Routes**: server-side fetch via Next.js API routes
 
----
 
-# Page Flow
+# 2. Page Flow
 
 The interface is structured into a GPT assistant and 4 main tabs:
 
@@ -21,17 +20,16 @@ The interface is structured into a GPT assistant and 4 main tabs:
 
 Each tab displays a combination of raw metrics and visualizations.
 
----
 
-# Interaction Logic
+# 3. Interaction Logic
 
-## Brand & Model Selection
+## 3.1 Brand & Model Selection
 
 - **Step 1**: User selects a car brand from dropdown (e.g., Tesla, BYD)
 - **Step 2**: Based on brand, model dropdown updates dynamically
 - **Step 3**: After selection, all tabs update with relevant data
 
-## Upload ESG Sentiment Report
+## 3.2 Upload ESG Sentiment Report
 
 Users can upload a PDF-format ESG report directly through the interface. Once uploaded, the system automatically performs sentiment analysis using a fine-tuned DistilBERT model.
 
@@ -42,11 +40,10 @@ The analysis extracts relevant content from the report, classifies it into Envir
 - A summary bar showing sentiment distribution
 
 
----
 
-# Tab Details
+# 4. Tab Details
 
-## Car Performance Tab
+## 4.1 Car Performance Tab
 
 - **Vehicle Type**: Displays powertrain (electricity/hybrid/gasoline)
 - **Specs Shown**:
@@ -61,7 +58,7 @@ The analysis extracts relevant content from the report, classifies it into Envir
 
 
 
-##  Sentiment Analysis Tab
+##  4.2 Sentiment Analysis Tab
 
 - **Scoring**:
   - ESG sentiment polarity scores
@@ -73,7 +70,7 @@ The analysis extracts relevant content from the report, classifies it into Envir
 
 
 
-## ESG Performance Tab
+## 4.3 ESG Performance Tab
 
 - **Total ESG Score**: 
   - Displayed as a radar chart visualizing the scores across the Environmental, Social, and Governance dimensions.
@@ -82,7 +79,7 @@ The analysis extracts relevant content from the report, classifies it into Envir
 
 
 
-## Stock Performance Tab
+## 4.4 Stock Performance Tab
 
 - **Data Source**: `yfinance` data fetched from backend
 - **Views**:
@@ -92,9 +89,8 @@ The analysis extracts relevant content from the report, classifies it into Envir
   - Market capitalization
 - **Charts**: Line chart showing real-time trends for selected automaker
 
----
 
-# Routing & State Management
+# 5. Routing & State Management
 
 The application is structured around a modular and responsive routing and state management system. Each tab dynamically fetches and renders its data as needed.
 
@@ -111,17 +107,15 @@ The application is structured around a modular and responsive routing and state 
 - **API Optimization**: Cached state prevents redundant fetching when switching tabs unless forced.
 
 
----
 
-# Testing & Responsiveness
+# 6. Testing & Responsiveness
 
 - **Responsive Layout**: Grid-based with Tailwind breakpoints
 - **Tested Browsers**: Chrome, Safari, Edge
 - **Mobile Support**: UI adapts to screen size, tabs become stackable
 
----
 
-# Future Improvements
+# 7. Future Improvements
 
 - Add loading spinners during data fetch
 - Allow user-defined weights for technical scoring
