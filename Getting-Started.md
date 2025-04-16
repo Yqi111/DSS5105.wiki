@@ -2,6 +2,7 @@
 
 Before you begin, make sure you have the following installed:
 
+
 - [Node.js (LTS version)](https://nodejs.org/)
 - [Python 3.8+](https://www.python.org/)
 - [VS Code](https://code.visualstudio.com/)
@@ -18,12 +19,14 @@ Before you begin, make sure you have the following installed:
 
 ```
 green-cars-esg/
-├── app/                 # FastAPI backend (main.py)
-├── components/          # Frontend components
-├── data/                # CSVs, datasets
-├── public/              # Static files
-├── styles/              # Tailwind & global styles
-├── page.tsx             # Entry page for frontend
+├── app/                           # App Router structure 
+│   ├── page.tsx                   # Entry page for frontend
+│   └── ...                        # Other route files/components
+├── components/                    # Frontend components
+├── data/                          # CSVs, datasets
+├── public/                        # Static files (images, fonts, etc.)
+├── styles/                        # Tailwind & global styles
+├── main.py                        # FastAPI backend
 ├── ...
 ```
 
@@ -38,7 +41,18 @@ git clone https://github.com/Yqi111/DSS5105.git
 cd green-cars-esg
 ```
 
-### 2. Start the Frontend (Next.js + Tailwind)
+### 2. Create Python Virtual Environment
+```bash
+python -m venv venv
+source venv/bin/activate
+```
+
+### 3. Install Python Dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Start the Frontend (Next.js + Tailwind)
 
 In VS Code, open the `green-cars-esg` folder. Then:
 
@@ -55,7 +69,7 @@ npm run dev
 The frontend will run at:  
 👉 http://localhost:3000
 
-### 3. Start the Backend (FastAPI)
+### 5. Start the Backend (FastAPI)
 
 - Open **Terminal B** in the same folder
 - Run:
