@@ -59,7 +59,7 @@ This allows users to assess a specific report’s sustainability tone at a glanc
   - Emission score using GHG per 10k km
   - Price & energy cost score
 
----
+
 
 ##  Sentiment Analysis Tab
 
@@ -71,23 +71,25 @@ This allows users to assess a specific report’s sustainability tone at a glanc
   - Sentiment Classification: A bar chart showing the distribution of positive, neutral, and negative statements within the ESG report.
   - ESG Polarity Radar Analysis: A radar chart visualizing the sentiment scores across the Environmental, Social, and Governance dimensions.
 
----
+
 
 ## ESG Performance Tab
 
-- **Total ESG Score**: Displayed as a radar chart visualizing the scores across the Environmental, Social, and Governance dimensions.
+- **Total ESG Score**: 
+  - Displayed as a radar chart visualizing the scores across the Environmental, Social, and Governance dimensions.
 - **Charts**:
   - Time series for number of cars produced
 
----
+
 
 ## Stock Performance Tab
 
 - **Data Source**: `yfinance` data fetched from backend
 - **Views**:
-  - Daily
-  - Weekly
-  - Monthly
+  - Stock ticker
+  - Real-time price
+  - Price change
+  - Market capitalization
 - **Charts**: Line chart showing real-time trends for selected automaker
 
 ---
