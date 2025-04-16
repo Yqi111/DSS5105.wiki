@@ -32,25 +32,25 @@ green-cars-esg/
 
 # 3. Run the Project Locally
 
-## 1. Clone the Repository
+## 3.1 Clone the Repository
 
 ```bash
 git clone https://github.com/Yqi111/DSS5105.git
 cd green-cars-esg
 ```
 
-## 2. Create Python Virtual Environment
+## 3.2 Create Python Virtual Environment
 ```bash
 python -m venv venv
 source venv/bin/activate
 ```
 
-## 3. Install Python Dependencies
+## 3.3 Install Python Dependencies
 ```bash
 pip install -r requirements.txt
 ```
 
-## 4. Start the Frontend (Next.js + Tailwind)
+## 3.4 Start the Frontend (Next.js + Tailwind)
 
 In VS Code, open the `green-cars-esg` folder. Then:
 
@@ -67,7 +67,7 @@ npm run dev
 The frontend will run at:  
 👉 http://localhost:3000
 
-## 5. Start the Backend (FastAPI)
+## 3.5 Start the Backend (FastAPI)
 
 - Open **Terminal B** in the same folder
 - Run:
