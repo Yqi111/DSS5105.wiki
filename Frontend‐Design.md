@@ -89,8 +89,19 @@ The analysis extracts relevant content from the report, classifies it into Envir
   - Market capitalization
 - **Charts**: Line chart showing real-time trends for selected automaker
 
+# 5. Chatbox Design
 
-# 5. Routing & State Management
+The chatbox enables real-time interaction with the system. It allows users to ask questions, request insights, and receive instant responses based on the data.
+
+## Key Features:
+- **Real-time Interaction**: Instant responses from the system.
+- **User Input**: Simple text input for user queries.
+- **AI Integration**: Responds with ESG analysis, sentiment insights, etc.
+- **Minimalist UI**: Non-intrusive design that integrates smoothly with the dashboard.
+- **Error Handling**: Displays clear error messages if issues arise.
+
+
+# 6. Routing & State Management
 
 The application is structured around a modular and responsive routing and state management system. Each tab dynamically fetches and renders its data as needed.
 
@@ -108,14 +119,14 @@ The application is structured around a modular and responsive routing and state 
 
 
 
-# 6. Testing & Responsiveness
+# 7. Testing & Responsiveness
 
 - **Responsive Layout**: Grid-based with Tailwind breakpoints
 - **Tested Browsers**: Chrome, Safari, Edge
 - **Mobile Support**: UI adapts to screen size, tabs become stackable
 
 
-# 7. Future Improvements
+# 8. Future Improvements
 
 - Add loading spinners during data fetch
 - Allow user-defined weights for technical scoring
