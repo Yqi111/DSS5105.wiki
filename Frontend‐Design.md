@@ -2,10 +2,13 @@
 
 - **Framework**: [Next.js](https://nextjs.org/) with Node.js 
 - **Styling**: Tailwind CSS  
-- **Charting**: Plotly.js & React-Plotly  
+- **Charting**: Recharts 
 - **UI Library**: shadcn/ui  
 - **State Management**: useState, useEffect (React Hooks)  
-- **Data Fetching**: `fetch()` calls to FastAPI backend
+- **Data Fetching**: 
+  - **FastAPI Backend**: fetch() calls to FastAPI backend
+  - **Next.js API Routes**: server-side fetch via Next.js API routes
+
 ---
 
 # Page Flow
@@ -93,11 +96,11 @@ This allows users to assess a specific report’s sustainability tone at a glanc
 
 ---
 
-## Routing & State Management
+# Routing & State Management
 
 The application is structured around a modular and responsive routing and state management system. Each tab dynamically fetches and renders its data as needed.
 
-### Key Logic
+## Key Logic
 
 - **Dynamic Data Fetching**: Each tab (e.g., Car Performance) uses `useEffect` to fetch relevant data from the backend asynchronously via endpoints like `/api/performance`.
 - **Loading State**: While data is being fetched, a loading spinner is shown to enhance user experience.
@@ -125,6 +128,4 @@ The application is structured around a modular and responsive routing and state 
 - Add loading spinners during data fetch
 - Allow user-defined weights for technical scoring
 - Add download/export options for ESG score reports
-
----
 
