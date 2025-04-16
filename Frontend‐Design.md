@@ -41,8 +41,6 @@ The analysis extracts relevant content from the report, classifies it into Envir
 - Individual E/S/G sentiment scores
 - A summary bar showing sentiment distribution
 
-This allows users to assess a specific report’s sustainability tone at a glance.
-
 
 ---
 
@@ -66,9 +64,9 @@ This allows users to assess a specific report’s sustainability tone at a glanc
 ##  Sentiment Analysis Tab
 
 - **Scoring**:
-  - ESG Sentiment Polarity Scores
-  - ESG Sentiment Polarity Breakdown (E/S/G)
-  - ESG Sentiment Data Table
+  - ESG sentiment polarity scores
+  - ESG sentiment polarity breakdown (E/S/G)
+  - ESG sentiment data table
 - **Visualization**:
   - Sentiment Classification: A bar chart showing the distribution of positive, neutral, and negative statements within the ESG report.
   - ESG Polarity Radar Analysis: A radar chart visualizing the sentiment scores across the Environmental, Social, and Governance dimensions.
