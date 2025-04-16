@@ -11,5 +11,5 @@ The automotive sector's evolution demands tools evaluating both vehicle performa
 ## Contents
 1. [Methodologies](1.-Methodologies)
 2. [Frontend Design](2.-frontend-design)
-3. [Getting Started](3.-Getting-Started)
+3. [Getting Started](3.-getting-started)
 
