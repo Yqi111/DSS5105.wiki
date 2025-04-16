@@ -12,4 +12,5 @@ The automotive sector's evolution demands tools evaluating both vehicle performa
 
 
 - [Methodologies](Methodologies)
+- [Frontend‐Design](Frontend‐Design)
 - [Getting-Started](Getting-Started)
