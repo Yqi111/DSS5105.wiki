@@ -21,11 +21,14 @@ This framework evaluates vehicles using specifications from UltimateSpecs.
   - Fuel: 2.6 SGD/L
 
 ## 1.3 Scoring Formula
-Score = (Horsepower / Acceleration)^β × (GHG_10k)^(-γ) × (Price)^(-σ)
+$$
+\text{Score} = \left( \frac{\text{Horsepower}}{\text{Acceleration}} \right)^{\beta} \times \left( \text{GHG}_{10k} \right)^{-\gamma} \times \left( \text{Price} \right)^{-\sigma}
+$$
 
 
-- β, γ, σ are user-defined weights  
-- (Horsepower / Acceleration) = Performance Factor  
+- **$\beta$, $\gamma$, $\sigma$** are user-defined weights.
+- Performance Factor = $\dfrac{\text{Horsepower}}{\text{Acceleration}}$
+
 
 ## 1.4 Output
 
@@ -64,7 +67,6 @@ Based on GRI Standards, includes:
 ## 2.4 Sentiment Model
 
 - **Model:** DistilBERT fine-tuned on FinBERT  
-- **F1-score:** 0.88  
 - **Sentiment Scores:** [-1, +1]  
   - Positive: > 0.1  
   - Neutral: [-0.1, 0.1]  
