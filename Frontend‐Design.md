@@ -94,12 +94,22 @@ This allows users to assess a specific report’s sustainability tone at a glanc
 
 ---
 
-# Routing & State Management
+## Routing & State Management
 
-- All logic is handled within a single `page.tsx` page
-- Tabs are controlled using state (`selectedTab`)
-- Brand & model selections update the central data object
-- API responses are cached to avoid refetching on tab switch
+The application is structured around a modular and responsive routing and state management system. Each tab dynamically fetches and renders its data as needed.
+
+### Key Logic
+
+- **Dynamic Data Fetching**: Each tab (e.g., Car Performance) uses `useEffect` to fetch relevant data from the backend asynchronously via endpoints like `/api/performance`.
+- **Loading State**: While data is being fetched, a loading spinner is shown to enhance user experience.
+- **Conditional Rendering**: Once data is loaded, it is filtered based on the user's brand and model selections before being rendered into grids or visualizations.
+- **Tab Management**: Tabs are rendered using `<TabsContent value="...">` components from `shadcn/ui`, each containing its own logic and layout.
+- **State-Driven Selections**:
+  - Brand and model selections are tracked using React state.
+  - Filtering logic ensures only relevant data is displayed based on current selections.
+- **No Full Routing**: The entire interface lives inside `page.tsx`. There is no full-page routing; all transitions happen within tabs and controlled components.
+- **API Optimization**: Cached state prevents redundant fetching when switching tabs unless forced.
+
 
 ---
 
